@@ -91,6 +91,7 @@ Version 1.62.1
 | v1, `#loginBtn` | `npx playwright test` | **1 passed** | `results/pw-v1.txt` |
 | v2, `#loginBtn` (эвдэрсэн) | `DEMO=demo-v2.html npx playwright test` | **1 failed** — `TimeoutError: locator.click: Timeout 10000ms exceeded.` (`waiting for locator('#loginBtn')`) | `results/pw-v2-broken.txt` |
 | v2, AI-ийн self-healing локатор | `npx playwright test -g self-healing` | **1 passed** | `results/pw-v2-healed.txt` |
+| v2, ChatGPT-ийн self-healing локатор | `npx playwright test -g ChatGPT` | **1 passed** | `results/pw-v2-healed-chatgpt.txt` |
 | v1, семантик | `npx playwright test -g семантик` | **1 passed** | `results/pw-semantic-v1.txt` |
 | v2, семантик | `DEMO=demo-v2.html npx playwright test -g семантик` | **1 passed** | `results/pw-semantic-v2.txt` |
 
@@ -99,7 +100,9 @@ Version 1.62.1
 
 **AI-ийн санал** (`prompts/ajil3.md`): `form.auth-form button[type="submit"]` — DOM-д ганц submit товч,
 текст "Нэвтрэх" таарсан гэдгээр ~90% итгэлтэй гэж үндэслэсэн; өөрөө `getByRole`-г хамгийн тогтвортой
-альтернатив гэж дурдсан. Self-healing тест нь зөвхөн v2-ын DOM-д зориулагдсан засвар тул хуудсыг
+альтернатив гэж дурдсан. **ChatGPT** ижил prompt-д шууд `getByRole('button', { name: 'Нэвтрэх', exact: true })` буюу
+семантик локатор санал болгож (итгэлцэл 9/10), ID/CSS-ээс хамаарахгүй байхыг үндэслэл болгосон — өөрөөр
+хэлбэл хоёр AI-ийн нэг нь эвдэрсэн локаторыг "эмчилсэн", нөгөө нь эвдрэхгүй локатор руу шилжүүлсэн. Self-healing тест нь зөвхөн v2-ын DOM-д зориулагдсан засвар тул хуудсыг
 `demo-v2.html` гэж тогтмол заасан (v1 дээр `.auth-form` байхгүй).
 
 **Харьцуулалт.** Self-healing засвар нь локатор эвдэрсний ДАРАА ажилладаг: AI шинэ DOM-оос хамгийн

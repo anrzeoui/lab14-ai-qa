@@ -22,6 +22,13 @@ test('self-healing локатор (AI санал) — demo-v2.html', async ({ pa
   await page.locator('form.auth-form button[type="submit"]').click();
 });
 
+// Ажил 3: 2 дахь AI (ChatGPT)-ийн self-healing санал (prompts/ajil3.md) — v2-д зориулсан.
+//   npx playwright test -g ChatGPT
+test('self-healing локатор (ChatGPT санал) — demo-v2.html', async ({ page }) => {
+  await page.goto(pageUrl('demo-v2.html'));
+  await page.getByRole('button', { name: 'Нэвтрэх', exact: true }).click();
+});
+
 // Ажил 3: семантик локатор — хэрэглэгчийн харж буй үүрэг + нэрээр хайна.
 //   npx playwright test -g семантик                      (v1)
 //   DEMO=demo-v2.html npx playwright test -g семантик    (v2)
