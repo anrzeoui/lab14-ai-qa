@@ -14,5 +14,18 @@ test(`id локатор — ${DEMO}`, async ({ page }) => {
   await page.locator('#loginBtn').click();
 });
 
-// TODO Ажил 3: AI-ийн санал болгосон (self-healing) локатортой тест
-// TODO Ажил 3: getByRole('button', { name: 'Нэвтрэх' }) семантик локатортой тест
+// Ажил 3: self-healing — AI (Claude Opus 5.5)-д demo-v2.html-ийн DOM-ыг өгч эвдэрсэн
+// #loginBtn-ийн оронд санал болгуулсан локатор (prompts/ajil3.md). Энэ засвар нь
+// зөвхөн v2-ын DOM-д зориулагдсан тул хуудсыг demo-v2.html гэж тогтмол заав.
+test('self-healing локатор (AI санал) — demo-v2.html', async ({ page }) => {
+  await page.goto(pageUrl('demo-v2.html'));
+  await page.locator('form.auth-form button[type="submit"]').click();
+});
+
+// Ажил 3: семантик локатор — хэрэглэгчийн харж буй үүрэг + нэрээр хайна.
+//   npx playwright test -g семантик                      (v1)
+//   DEMO=demo-v2.html npx playwright test -g семантик    (v2)
+test(`семантик локатор — ${DEMO}`, async ({ page }) => {
+  await page.goto(pageUrl(DEMO));
+  await page.getByRole('button', { name: 'Нэвтрэх' }).click();
+});
