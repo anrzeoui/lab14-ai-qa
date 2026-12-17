@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /home/anrzeoui/Desktop/lab14/lab14-ai-qa/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/anrzeoui/Desktop/lab14/lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 15 items
+
+tests_ai_code_only/test_validators_code_only.py::test_valid_email PASSED [  6%]
+tests_ai_code_only/test_validators_code_only.py::test_email_without_at_is_invalid PASSED [ 13%]
+tests_ai_code_only/test_validators_code_only.py::test_test_com_domain_is_rejected PASSED [ 20%]
+tests_ai_code_only/test_validators_code_only.py::test_other_domain_ending_in_test_com_is_accepted PASSED [ 26%]
+tests_ai_code_only/test_validators_code_only.py::test_uppercase_test_com_is_accepted PASSED [ 33%]
+tests_ai_code_only/test_validators_code_only.py::test_email_with_only_at_sign PASSED [ 40%]
+tests_ai_code_only/test_validators_code_only.py::test_empty_email PASSED [ 46%]
+tests_ai_code_only/test_validators_code_only.py::test_short_password_is_weak[] PASSED [ 53%]
+tests_ai_code_only/test_validators_code_only.py::test_short_password_is_weak[abc] PASSED [ 60%]
+tests_ai_code_only/test_validators_code_only.py::test_short_password_is_weak[abc1234] PASSED [ 66%]
+tests_ai_code_only/test_validators_code_only.py::test_password_missing_digit_or_letter_is_medium[abcdefgh] PASSED [ 73%]
+tests_ai_code_only/test_validators_code_only.py::test_password_missing_digit_or_letter_is_medium[12345678] PASSED [ 80%]
+tests_ai_code_only/test_validators_code_only.py::test_password_missing_digit_or_letter_is_medium[!!!!!!!!] PASSED [ 86%]
+tests_ai_code_only/test_validators_code_only.py::test_password_with_digit_and_letter_is_strong[abcd1234] PASSED [ 93%]
+tests_ai_code_only/test_validators_code_only.py::test_password_with_digit_and_letter_is_strong[Passw0rdLong] PASSED [100%]
+
+============================== 15 passed in 0.04s ==============================
