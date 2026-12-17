@@ -43,7 +43,7 @@ Accuracy, Timeliness).
 
 # 2 дахь AI — ChatGPT
 
-- **AI:** ChatGPT (OpenAI, вэб хувилбар) — шинэ чат, өмнөх контекстгүй
+- **AI:** ChatGPT (OpenAI), загвар: Sol 5.2 — шинэ чат, өмнөх контекстгүй
 - **Огноо:** 2026-12-17
 - **Prompt:** дээрхтэй ЯГ ижил (DATA_DICTIONARY.md бүтэн + staff.csv толгой мөр ба эхний 10 мөр).
 

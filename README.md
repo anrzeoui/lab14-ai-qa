@@ -18,8 +18,8 @@ $ npx playwright --version
 Version 1.62.1
 ```
 
-**Ашигласан AI (2):** Claude (Anthropic, Claude Opus 5.5, Claude Code CLI) — бүх ажилд; ChatGPT (OpenAI,
-вэб хувилбар) — Ажил 3, 5б-д харьцуулалтын 2 дахь AI болгон. Prompt бүр ба AI-ийн
+**Ашигласан AI (2):** Claude (Anthropic, Claude Opus 5.5, Claude Code CLI) — бүх ажилд; ChatGPT (OpenAI, Sol 5.2,
+вэб) — Ажил 3, 5б-д харьцуулалтын 2 дахь AI болгон. Prompt бүр ба AI-ийн
 хариултын гол хэсгүүд `prompts/ajil1.md … ajil5.md`-д огноотой хадгалагдсан.
 
 ---
