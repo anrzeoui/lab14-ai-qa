@@ -39,9 +39,12 @@ def test_email_dot_only_in_local_part_is_invalid():
     assert is_valid_email("first.last@examplecom") is False
 
 
-def test_email_domain_starting_with_dot_is_invalid():
-    # "a@.com" — домэйн нэр хоосон
-    assert is_valid_email("a@.com") is False
+def test_email_domain_starting_with_dot_follows_spec_literally():
+    # ӨӨРӨӨ ЗАСАВ: AI "a@.com"-ийг хүчингүй гэж таамагласан. Спецификацийн 2-р дүрэм
+    # зөвхөн "'@'-ийн дараа дор хаяж нэг '.'" гэдэг — домэйн нэр хоосон байж болохгүй
+    # гэсэн дүрэм алга. Спецификаци тодорхойгүй тул үгчилсэн тайлбарыг сонгож,
+    # README-ийн "Тодруулах асуулт"-д бүртгэв.
+    assert is_valid_email("a@.com") is True
 
 
 # Дүрэм 3: '@'-ийн өмнөх хэсэг хоосон биш

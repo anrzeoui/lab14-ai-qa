@@ -1,0 +1,32 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /home/anrzeoui/Desktop/lab14/lab14-ai-qa/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/anrzeoui/Desktop/lab14/lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 23 items
+
+tests_ai/test_validators.py::test_email_simple_valid PASSED              [  4%]
+tests_ai/test_validators.py::test_email_without_at_is_invalid PASSED     [  8%]
+tests_ai/test_validators.py::test_email_with_two_at_signs_is_invalid PASSED [ 13%]
+tests_ai/test_validators.py::test_email_with_at_in_local_and_domain_is_invalid PASSED [ 17%]
+tests_ai/test_validators.py::test_email_domain_without_dot_is_invalid PASSED [ 21%]
+tests_ai/test_validators.py::test_email_domain_with_short_tld_is_valid PASSED [ 26%]
+tests_ai/test_validators.py::test_email_dot_only_in_local_part_is_invalid PASSED [ 30%]
+tests_ai/test_validators.py::test_email_domain_starting_with_dot_follows_spec_literally PASSED [ 34%]
+tests_ai/test_validators.py::test_email_empty_local_part_is_invalid PASSED [ 39%]
+tests_ai/test_validators.py::test_email_test_com_domain_is_rejected PASSED [ 43%]
+tests_ai/test_validators.py::test_email_test_com_uppercase_is_rejected PASSED [ 47%]
+tests_ai/test_validators.py::test_email_similar_domain_is_not_rejected PASSED [ 52%]
+tests_ai/test_validators.py::test_email_empty_string_is_invalid PASSED   [ 56%]
+tests_ai/test_validators.py::test_password_shorter_than_8_is_weak[] PASSED [ 60%]
+tests_ai/test_validators.py::test_password_shorter_than_8_is_weak[a] PASSED [ 65%]
+tests_ai/test_validators.py::test_password_shorter_than_8_is_weak[abc123] PASSED [ 69%]
+tests_ai/test_validators.py::test_password_shorter_than_8_is_weak[abcd123] PASSED [ 73%]
+tests_ai/test_validators.py::test_password_7_chars_with_letters_and_digits_is_weak PASSED [ 78%]
+tests_ai/test_validators.py::test_password_8_letters_only_is_medium PASSED [ 82%]
+tests_ai/test_validators.py::test_password_8_digits_only_is_medium PASSED [ 86%]
+tests_ai/test_validators.py::test_password_8_symbols_only_is_medium PASSED [ 91%]
+tests_ai/test_validators.py::test_password_exactly_8_letters_and_digits_is_strong PASSED [ 95%]
+tests_ai/test_validators.py::test_password_long_mixed_is_strong PASSED   [100%]
+
+============================== 23 passed in 0.05s ==============================
